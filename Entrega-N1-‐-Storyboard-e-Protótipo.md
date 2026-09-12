@@ -4,7 +4,13 @@
 **Cenário de Uso:** Assinar Plano de Refeições
 **Ator Principal:** Assinante
 
-Bem-vindos à documentação da nossa primeira entrega (N1) da disciplina de Projeto de Software. Esta página detalha a interface elaborada pelo nosso grupo para o fluxo principal de assinatura de marmitas e o mapeamento das regras de negócio para o Modelo de Classes de Domínio[cite: 1].
+Bem-vindos à documentação da nossa primeira entrega (N1) da disciplina de Projeto de Software. Esta página detalha a interface elaborada pelo nosso grupo para o fluxo principal de assinatura de marmitas e o mapeamento das regras de negócio para o Modelo de Classes de Domínio.
+
+---
+### 🔗 Links Importantes da N1
+*   **▶️ Vídeo de Apresentação:** [Clique aqui para assistir ao nosso vídeo explicativo](COLE_AQUI_O_LINK_DO_YOUTUBE_OU_DRIVE)
+*   **📱 Protótipo Interativo:** [Acesse o fluxo completo das telas aqui](COLE_AQUI_O_LINK_DO_PROTOTIPO_SE_HOUVER)
+---
 
 ---
 
