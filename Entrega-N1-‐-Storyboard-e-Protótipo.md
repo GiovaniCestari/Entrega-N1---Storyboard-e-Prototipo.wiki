@@ -6,6 +6,11 @@
 
 Bem-vindos à documentação da nossa primeira entrega (N1) da disciplina de Projeto de Software. Esta página detalha a interface elaborada pelo nosso grupo para o fluxo principal de assinatura de marmitas e o mapeamento das regras de negócio para o Modelo de Classes de Domínio.
 
+Integrantes: 
+Giovani de Oliveira Cestari Ra: 10738542.
+/ Guilherme Ruotolo da Costa Ra: 10736376.
+/ Julio Cesar Nunes Mechi Ra: 10737836. 
+
 ---
 ### 🔗 Links Importantes da N1
 *   **▶️ Vídeo de Apresentação:** [Clique aqui para assistir ao nosso vídeo explicativo](COLE_AQUI_O_LINK_DO_YOUTUBE_OU_DRIVE)
