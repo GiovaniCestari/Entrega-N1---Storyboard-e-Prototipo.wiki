@@ -9,7 +9,7 @@ Bem-vindos à documentação da nossa primeira entrega (N1) da disciplina de Pro
 ---
 ### 🔗 Links Importantes da N1
 *   **▶️ Vídeo de Apresentação:** [Clique aqui para assistir ao nosso vídeo explicativo](COLE_AQUI_O_LINK_DO_YOUTUBE_OU_DRIVE)
-*   **📱 Protótipo Interativo:** [Acesse o fluxo completo das telas aqui](COLE_AQUI_O_LINK_DO_PROTOTIPO_SE_HOUVER)
+*   **📱 Protótipo Interativo:** [Acesse o fluxo completo das telas aqui](https://revamp-fog-56444308.figma.site)
 ---
 
 ---
