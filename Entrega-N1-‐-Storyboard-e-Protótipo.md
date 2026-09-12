@@ -86,6 +86,7 @@ Para garantir a robustez da experiência do usuário, mapeamos os fluxos alterna
 ## 3. Diagrama de Classes de Domínio
 
 Com base na implementação das telas e das entidades que manipulamos no estado da aplicação, modelamos a seguinte estrutura para o negócio.
+<img width="855" height="827" alt="image" src="https://github.com/user-attachments/assets/808f0e52-e00a-4e3d-b184-d769925c5bba" />
 
 
 ## 3.1. Justificativas do nosso Design (Orientação a Objetos)
