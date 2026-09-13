@@ -13,8 +13,10 @@ Giovani de Oliveira Cestari Ra: 10738542.
 
 ---
 ### 🔗 Links Importantes da N1
-*   **▶️ Vídeo de Apresentação:** [Clique aqui para assistir ao nosso vídeo explicativo](COLE_AQUI_O_LINK_DO_YOUTUBE_OU_DRIVE)
+*   **▶️ Vídeo de Apresentação:** [Clique aqui para assistir ao nosso vídeo explicativo](https://www.youtube.com/watch?v=VBZklIOlx2I)
 *   **📱 Protótipo Interativo:** [Acesse o fluxo completo das telas aqui](https://revamp-fog-56444308.figma.site)
+*   **🖥️ Apresentação PowerPoint:** [Entrega_N1_Minha_Refeicao.pptx](https://github.com/user-attachments/files/32167554/Entrega_N1_Minha_Refeicao.pptx)
+
 ---
 
 ---
