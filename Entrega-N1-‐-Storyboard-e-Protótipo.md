@@ -32,7 +32,7 @@ Desenvolvemos o nosso protótipo estruturado em 7 etapas principais de navegaç�
     *   Ao clicar em "Enviar SMS", o sistema simula o envio e exibe o campo para inserir o código de 6 dígitos.
 <img width="436" height="719" alt="image" src="https://github.com/user-attachments/assets/611fe9d6-ed24-43ad-abc9-038f80c617ef" />
 
-    *   A validação ocorre ao inserir um código válido e confirmar a ação[cite: 1].
+    *   A validação ocorre ao inserir um código válido e confirmar a ação.
 *   **Passo 2: Seleção de Planos (`ScreenPlans`)**
     *   O sistema lista os planos disponíveis, configurados com *badges* de destaque (ex: "Popular", "Melhor custo").
     *   O usuário visualiza a periodicidade da entrega (Semanal/Mensal), a quantidade de refeições (15 ou 20) e o valor total.
