@@ -86,7 +86,23 @@ Desenvolvemos o nosso protótipo estruturado em 7 etapas principais de navegaç�
 
 ---
 
-## 2. Tratamento de Fluxos Alternativos na Interface
+## 2. Identificação de Classes Candidatas
+
+Para a construção do modelo de domínio do sistema "Minha Refeição", procedeu-se à análise léxica (identificação de substantivos) a partir do cenário de uso "Assinar Plano de Refeições", filtrando as entidades essenciais que constituem o núcleo do negócio.
+
+| Substantivo Analisado | Classificação | Justificativa |
+| :--- | :--- | :--- |
+| **Assinante** | Classe de Domínio | Entidade central que representa o utilizador cliente da plataforma, armazenando os dados de contacto e o estado de validação. |
+| **Plano de Assinatura** | Classe de Domínio | Catálogo que define as regras de contratação, a periodicidade, os limites de refeições e o respetivo valor comercial. |
+| **Preferência Alimentar** | Enum / Domínio | Parametriza as restrições alimentares do cliente (ex.: Tradicional, Vegetariana, Sem Lactose) para filtrar dinamicamente o cardápio. |
+| **Refeição** | Classe de Domínio | Descreve cada item alimentar disponibilizado no catálogo semanal, incluindo informações nutricionais e categorias. |
+| **Assinatura** | Classe de Domínio | Entidade agregadora que formaliza o vínculo contratual entre o assinante, o plano escolhido, o endereço e o ciclo de cobrança. |
+| **Endereço de Entrega** | Classe de Domínio | Especifica a localização física de destino para a entrega recorrente das marmitas contratadas. |
+| **Item do Pedido** | Classe de Domínio | Linha de detalhe que relaciona uma refeição específica à respetiva quantidade selecionada pelo utilizador. |
+| **Pagamento** | Classe de Domínio | Regista a transação financeira, os dados do cartão e o estado da autorização efetuada pela operadora externa. |
+
+---
+## 3. Tratamento de Fluxos Alternativos na Interface
 
 Para garantir a robustez da experiência do usuário, mapeamos os fluxos alternativos[cite: 1] diretamente nas regras de bloqueio e alertas da nossa interface:
 
@@ -96,13 +112,13 @@ Para garantir a robustez da experiência do usuário, mapeamos os fluxos alterna
 
 ---
 
-## 3. Diagrama de Classes de Domínio
+## 4. Diagrama de Classes de Domínio
 
 Com base na implementação das telas e das entidades que manipulamos no estado da aplicação, modelamos a seguinte estrutura para o negócio.
 <img width="855" height="827" alt="image" src="https://github.com/user-attachments/assets/808f0e52-e00a-4e3d-b184-d769925c5bba" />
 
 
-## 3.1. Justificativas do nosso Design (Orientação a Objetos)
+## 4.1. Justificativas do nosso Design (Orientação a Objetos)
 Associação de Preferências: Projetamos a classe Refeicao com uma relação direta com PreferenciaAlimentar, o que nos permite filtrar o cardápio dinamicamente com base nas restrições do cliente.
 
 Composição de Pedido: Centralizamos a lógica do carrinho na própria entidade Assinatura (através da composição forte *-- com ItemPedido), refletindo exatamente o estado global da nossa interface.
